@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>URL Transformer</title>
+<style>
+body { font-family: Arial; background:#f4f6f8; padding:40px; }
+.container { max-width:600px; margin:auto; background:#fff; padding:20px; border-radius:10px; box-shadow:0 5px 20px rgba(0,0,0,0.1);}
+h2 { text-align:center; }
+input, select, button { width:100%; padding:10px; margin-top:10px; border-radius:6px; border:1px solid #ccc;}
+button { background:#226DB4; color:white; border:none; cursor:pointer;}
+.result { margin-top:20px; background:#f1f1f1; padding:10px; border-radius:6px; word-break:break-all;}
+</style>
+</head>
+<body>
+<div class="container">
+<h2>URL Transformer</h2>
+
+<select id="type">
+<option value="sdpondemand">help.sdpondemand.com</option>
+<option value="userguide">userguide.servicedeskplus.com</option>
+</select>
+
+<input type="text" id="url" placeholder="Enter URL">
+
+<button onclick="convert()">Convert</button>
+
+<div class="result">
+<p><strong>Relative:</strong><br><span id="relative"></span></p>
+<p><strong>Full URL:</strong><br><span id="full"></span></p>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
